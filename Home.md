@@ -8,3 +8,7 @@ See our website [here](https://pinelakeroboticsteam.lovable.app/)!
 
 Open TeamCode/src/main/java/org/firstinspires/ftc/teamcode to see our code, or click [here](https://github.com/EdwardCasler/FtcRobotController/tree/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode)!
 
+And what are our core values?
+<img width="2976" height="1279" alt="image" src="https://github.com/user-attachments/assets/648dbbd5-857e-44f1-8e2f-8652fb94efa0" />
+Remember these at all times and always perform them when you can
+
