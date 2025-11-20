@@ -1,1 +1,3 @@
-[![Image Description](https://github.com/user-attachments/assets/eb8eff92-bdc2-4791-8222-a190e8b5b83d)](https://www.google.com)
+
+# CLICK HERE TO SEE OUR ACTUAL WIKI!!!!
+[![Image Description](https://github.com/user-attachments/assets/eb8eff92-bdc2-4791-8222-a190e8b5b83d)](https://pinelakeroboticsteam.lovable.app/)
